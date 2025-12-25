@@ -1,0 +1,59 @@
+[
+    {
+        "id": 1,
+        "name": "double chicken burger",
+        "price": "$150",
+        "image": "images/burger.png"
+    },
+
+    {
+        "id": 2,
+        "name": "veggie pizza",
+        "price": "$350",
+        "image": "images/pizza.png"
+    },
+
+    {
+        "id": 3,
+        "name": "Fried chicken",
+        "price": "$500",
+        "image": "images/fried-chicken.png"
+    },
+
+    {
+        "id": 4,
+        "name": "lasagna",
+        "price": "$300",
+        "image": "images/lasagna.png"
+    },
+
+    {
+        "id": 1,
+        "name": "cheese sandwich",
+        "price": "$200",
+        "image": "images/sandwich.png"
+    },
+
+    {
+        "id": 2,
+        "name": "chicken roll",
+        "price": "$350",
+        "image": "images/chicken-roll.png"
+    },
+
+    {
+        "id": 3,
+        "name": "chicken pizza",
+        "price": "$350",
+        "image": "images/pizza.png"
+    },
+
+    {
+        "id": 4,
+        "name": "biryani",
+        "price": "$650",
+        "image": "images/biryani.webp"
+    }
+
+
+]
